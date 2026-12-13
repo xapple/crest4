@@ -44,13 +44,13 @@ class CrestMetadata:
 
     # The location of the metadata file is hardcoded #
     base_url  = "https://raw.githubusercontent.com/xapple/"
-    repo_path = "crest4/master/crest4/crest4_db_urls.json"
+    repo_path = "crest4/main/crest4/crest4_db_urls.json"
 
     # This will always retrieve the raw content of the latest version #
     metadata_url = base_url + repo_path
 
     # To see the HTML version on GitHub, simply head to this address instead:
-    # https://github.com/xapple/crest4/blob/master/crest4/crest4_db_urls.json
+    # https://github.com/xapple/crest4/blob/main/crest4/crest4_db_urls.json
 
     @property_cached
     def db_urls(self):

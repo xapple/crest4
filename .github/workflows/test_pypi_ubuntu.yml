@@ -4,7 +4,7 @@ permissions:
   actions: write
 
 # This workflow will install the latest PyPI release of the package (not the
-# master branch of the repository) and will run pytest on two python versions.
+# main branch of the repository) and will run pytest on two python versions.
 # It will search both in the real PyPI index and the test PyPI index.
 
 # You can also run it locally with these commands on macOS:

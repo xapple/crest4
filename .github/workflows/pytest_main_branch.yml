@@ -1,9 +1,9 @@
-name: Pytest master branch
+name: Pytest main branch
 permissions:
   contents: read
   actions: write
 
-# This workflow will run `pytest` on the latest commit of the master
+# This workflow will run `pytest` on the latest commit of the main
 # branch on GitHub, after having installed the package with pip.
 # It will run on the latest Ubuntu. If you want to run this locally,
 # look at the file crest4/crest4/tests/run.yml` for instructions.

@@ -1,5 +1,5 @@
 [![PyPI version](https://badge.fury.io/py/crest4.svg)](https://badge.fury.io/py/crest4)
-![Pytest passing](https://github.com/xapple/crest4/actions/workflows/pytest_master_branch.yml/badge.svg)
+![Pytest passing](https://github.com/xapple/crest4/actions/workflows/pytest_main_branch.yml/badge.svg)
 
 # CREST version 4.4.6
 
@@ -272,12 +272,12 @@ https://github.com/xapple/crest4_utils
 
 The repository for `crest4` comes along with five different GitHub actions for CI/CD which are:
 
-* Pytest master branch: ![Pytest passing](https://github.com/xapple/crest4/actions/workflows/pytest_master_branch.yml/badge.svg)
+* Pytest main branch: ![Pytest passing](https://github.com/xapple/crest4/actions/workflows/pytest_main_branch.yml/badge.svg)
 * Test PyPI release on Ubuntu: ![PyPI Ubuntu](https://github.com/xapple/crest4/actions/workflows/test_pypi_ubuntu.yml/badge.svg)
 * Test PyPI release on macOS: ![PyPI macOS](https://github.com/xapple/crest4/actions/workflows/test_pypi_macos.yml/badge.svg)
 * Test conda release on Ubuntu: ![conda Ubuntu](https://github.com/xapple/crest4/actions/workflows/test_conda_ubuntu.yml/badge.svg)
 
-Only the first action is set to be run automatically on each commit to the master branch. The four other actions can be manually launched and will run the pytest suite on different operating systems. The tests all run on python 3.14 by default, except `test_pypi_ubuntu` which also includes many old python versions.
+Only the first action is set to be run automatically on each commit to the main branch. The four other actions can be manually launched and will run the pytest suite on different operating systems. The tests all run on python 3.14 by default, except `test_pypi_ubuntu` which also includes many old python versions.
 
 ### Distributing the package
 
@@ -293,7 +293,7 @@ https://github.com/xapple/bumphub
 
 The location of the database files that `crest4` will download upon first run can easily be updated by editing this file:
 
-* https://github.com/xapple/crest4/blob/master/crest4/crest4_db_urls.json
+* https://github.com/xapple/crest4/blob/main/crest4/crest4_db_urls.json
 
 Once that file is updated, all downloads will now point to the new URLs, without even needing to redistribute a new version of `crest4`. This is possible as the JSON file is checked before initiating any new download.
 
