@@ -46,7 +46,7 @@ jobs:
         uses: actions/cache@v6
         with:
           path: ~/.crest4
-          key: crest4-db-${{ runner.os }}-${{ runner.arch }}
+          key: crest4-db-conda-${{ runner.os }}-${{ runner.arch }}
 
       - name: Run the pytest suite
         shell: bash -l {0}
