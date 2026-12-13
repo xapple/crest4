@@ -42,11 +42,11 @@ Since `crest4` is written in python it is compatible with all operating systems:
 
 ### Installing via `conda`
 
-    $ conda install -c bioconda -c conda-forge -c xapple crest4
+    $ conda install -c conda-forge crest4
 
 Or to create a custom environment named `crest` which you activate later:
 
-    $ conda create -n crest -c bioconda -c conda-forge -c xapple crest4
+    $ conda create -n crest -c conda-forge crest4
 
 Please note that on arm64 architectures (Apple Silicon), you have to use the pip method for installation.
 
@@ -60,8 +60,8 @@ Once the installation completes you are ready to use the `crest4` executable com
 
 In order to search the reference databases, you will also need either BLAST or VSEARCH installed. These can be installed automatically with the `conda` package manager.
 
-    $ conda install blast
-    $ conda install vsearch
+    $ conda install -c conda-forge -c bioconda blast
+    $ conda install -c conda-forge -c bioconda vsearch
 
 If you don't use `conda`, you can obtain them with these commands on Linux, provided you have admin rights:
 
@@ -283,7 +283,7 @@ Only the first action is set to be run automatically on each commit to the main 
 
 * Instructions for distributing and uploading `crest4` on PyPI so that it can be installed by `pip` can [be found here](https://packaging.python.org/guides/distributing-packages-using-setuptools/#uploading-your-project-to-pypi). The current uploaded version is [listed here](https://pypi.org/project/crest4/).
 
-* Instructions for distributing and uploading `crest4` on anaconda so that it can be installed by `conda` can [be found here](https://conda.io/projects/conda-build/en/latest/user-guide/tutorials/build-pkgs-skeleton.html). The current uploaded version is [listed here](https://anaconda.org/xapple/crest4).
+* `crest4` is distributed on conda-forge so that it can be installed by `conda`. New releases on PyPI are picked up by the conda-forge bot, which opens a pull request on the [crest4 feedstock](https://github.com/conda-forge/crest4-feedstock). The current uploaded version is [listed here](https://anaconda.org/conda-forge/crest4).
 
 Two scripts that automate these processes can be found in the following repository:
 

@@ -3,7 +3,6 @@ channels:
   - conda-forge
   - bioconda
   - defaults
-  - xapple
 dependencies:
   - autopaths==1.6.2
   - plumbing==2.11.3
