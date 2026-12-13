@@ -44,7 +44,7 @@ jobs:
         uses: actions/cache@v6
         with:
           path: ~/.crest4
-          key: crest4-db-all
+          key: crest4-db-${{ runner.os }}-${{ runner.arch }}
 
       - name: Update the APT package lists
         run: sudo apt-get update

@@ -33,7 +33,7 @@ jobs:
         uses: actions/cache@v6
         with:
           path: ~/.crest4
-          key: crest4-db-all
+          key: crest4-db-${{ runner.os }}-${{ runner.arch }}
 
       - name: Install BLAST and VSEARCH
         run: brew install blast vsearch

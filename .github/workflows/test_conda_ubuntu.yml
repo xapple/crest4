@@ -31,12 +31,12 @@ jobs:
       - name: Set up Python ${{ matrix.python-version }}
         uses: conda-incubator/setup-miniconda@v4
         with:
-          miniconda-version: "latest"
+          miniforge-version: latest
           auto-update-conda: true
           auto-activate: true
           python-version: ${{ matrix.python-version }}
 
-      - name: Install the package from anaconda
+      - name: Install the package from conda-forge
         shell: bash -l {0}
         run: conda install -y -c conda-forge -c bioconda crest4 blast vsearch
 
@@ -44,7 +44,7 @@ jobs:
         uses: actions/cache@v6
         with:
           path: ~/.crest4
-          key: crest4-db-all
+          key: crest4-db-${{ runner.os }}-${{ runner.arch }}
 
       - name: Run the pytest suite
         shell: bash -l {0}

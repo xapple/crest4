@@ -17,10 +17,9 @@ on:
   pull_request:
     branches:
       - main
-  # Also trigger on page_build, as well as release created events
-  page_build:
+  # Also trigger when a release is created
   release:
-    types: # This configuration does not affect the page_build event above
+    types:
       - created
 
 jobs:
@@ -46,7 +45,7 @@ jobs:
         uses: actions/cache@v6
         with:
           path: ~/.crest4
-          key: crest4-db-all
+          key: crest4-db-${{ runner.os }}-${{ runner.arch }}
 
       - name: Install BLAST and VSEARCH
         run: sudo apt-get install -y ncbi-blast+ vsearch
