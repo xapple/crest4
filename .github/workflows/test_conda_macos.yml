@@ -4,7 +4,7 @@ permissions:
   actions: write
 
 # This workflow will install the latest conda release of the package (not the
-# main branch of the repository) and will run pytest on two python versions.
+# main branch of the repository) and will run pytest on the Python versions listed below.
 
 on: workflow_dispatch
 
@@ -21,6 +21,8 @@ jobs:
         uses: conda-incubator/setup-miniconda@v4
         with:
           miniforge-version: latest
+          channels: conda-forge
+          conda-remove-defaults: "true"
           auto-update-conda: true
           auto-activate: true
           python-version: ${{ matrix.python-version }}
